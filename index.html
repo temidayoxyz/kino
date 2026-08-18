@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kino — Independent Cinema, Oslo</title>
+  <meta name="description" content="Kino is Oslo's last single-screen cinema — repertory programming on 35mm, a film club, and one very good screen since 1937." />
+  <meta property="og:title" content="Kino — Independent Cinema, Oslo" />
+  <meta property="og:description" content="One screen, 35mm, and the films nobody else will show. Since 1937." />
+  <meta property="og:image" content="/kino/og-image.svg" />
+  <link rel="icon" type="image/svg+xml" href="/kino/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Saira:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header id="site-header" data-page="home"></header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-media">
+        <img src="/kino/img/hero-cinema.jpg" alt="An empty cinema with rows of red seats facing a large screen" />
+      </div>
+      <div class="hero-content">
+        <p class="kicker">One screen · 35mm · since 1937</p>
+        <h1>The last<br /><em>single-screen</em><br />cinema in Oslo.</h1>
+        <p class="lede">No multiplex, no 3D, no problem. Kino shows films the way they were meant to be seen — on one screen, from one projector, in a room that smells faintly of popcorn and history.</p>
+        <div class="hero-actions">
+          <a class="btn btn-red" href="/kino/program.html">This week's program</a>
+          <a class="btn btn-ghost" href="/kino/club.html">The film club</a>
+        </div>
+      </div>
+      <aside class="hero-marquee" aria-label="Now showing">
+        <span class="mq-label">NOW SHOWING</span>
+        <span class="mq-title">Casablanca<br />— 35mm</span>
+        <span class="mq-time">tonight 19:00 · &amp; Wed 21:00</span>
+      </aside>
+    </section>
+
+    <!-- NOW SHOWING -->
+    <section class="now section">
+      <div class="section-head">
+        <p class="kicker">Now showing</p>
+        <h2>This week on<br />the one screen.</h2>
+        <a class="btn btn-ghost" href="/kino/program.html">Full program</a>
+      </div>
+      <div class="film-grid">
+        <article class="film-card reveal">
+          <div class="film-img"><img src="/kino/img/audience.jpg" alt="Audience watching a film in a dim cinema" /><span class="fno">01</span></div>
+          <h3>Casablanca · 1942</h3>
+          <p>35mm print, restored. The greatest movie ever programmed in this building — we should know, we've shown it 214 times.</p>
+          <span class="fmeta">Tonight 19:00 · Wed 21:00 · NOK 140</span>
+        </article>
+        <article class="film-card reveal">
+          <div class="film-img"><img src="/kino/img/reel-light.jpg" alt="A vintage film reel with soft light" /><span class="fno">02</span></div>
+          <h3>La Jetée · 1962</h3>
+          <p>Twenty-eight minutes of images that changed cinema. With the film club Q&amp;A on Thursday.</p>
+          <span class="fmeta">Thu 19:00 · club Q&amp;A · NOK 110</span>
+        </article>
+        <article class="film-card reveal">
+          <div class="film-img"><img src="/kino/img/marquee-night.jpg" alt="An illuminated theater marquee at night" /><span class="fno">03</span></div>
+          <h3>Oslo Stories · 2026</h3>
+          <p>A documentary shot in this very neighbourhood — world premiere, one week only, before the festival circuit takes it.</p>
+          <span class="fmeta">Fri–Sun 18:00 &amp; 20:30 · NOK 150</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- WHY ONE SCREEN -->
+    <section class="why">
+      <div class="why-img">
+        <img src="/kino/img/retro-projector.jpg" alt="A cozy retro cinema room with vintage film projectors" />
+      </div>
+      <div class="why-body">
+        <p class="kicker">Why one screen</p>
+        <h2>Because a film<br />deserves your<br /><em>whole attention.</em></h2>
+        <p>When a multiplex shows twelve films, each one gets a twelfth of the building's care. Here, one film gets everything: the right print, the right light, the right sound, and an audience that came for the same reason you did.</p>
+        <p>Our projector is from 1972 and has never missed a screening it was asked to give. That's the whole philosophy.</p>
+      </div>
+    </section>
+
+    <!-- CLUB TEASE -->
+    <section class="club section">
+      <div class="club-body">
+        <p class="kicker">The film club</p>
+        <h2>Twelve members.<br />One argument<br />a month.</h2>
+        <p>Each month, the club picks a film the program hasn't dared show, screens it with free popcorn, and argues about it for exactly forty-five minutes afterwards. New members join by letter — and by agreeing to defend at least one unpopular opinion.</p>
+        <a class="btn btn-ghost" href="/kino/club.html">About the club</a>
+      </div>
+      <div class="club-img">
+        <img src="/kino/img/ticket-hands.jpg" alt="Hands holding a movie ticket with popcorn" />
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta section">
+      <h2>The lights dim<br />at seven.</h2>
+      <p>No booking fees, no assigned seats, no trailers longer than the film. The doors open half an hour early — the best seats go to the early, as they always have.</p>
+      <a class="btn btn-ghost-invert" href="/kino/contact.html">Write to the cinema</a>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script type="module" src="/src/pages/home.js"></script>
+</body>
+</html>

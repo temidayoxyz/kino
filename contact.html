@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Kino, Oslo</title>
+  <meta name="description" content="Bookings, club letters and film requests at Kino, Oslo's last single-screen cinema." />
+  <meta property="og:title" content="Contact — Kino, Oslo" />
+  <meta property="og:image" content="/kino/og-image.svg" />
+  <link rel="icon" type="image/svg+xml" href="/kino/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Saira:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header id="site-header" data-page="contact"></header>
+
+  <main>
+    <section class="page-hero page-hero-contact">
+      <p class="kicker">Contact</p>
+      <h1>Write to<br /><em>the cinema.</em></h1>
+      <p class="lede">Bookings, club letters, film requests — or the location of a print everyone else has given up on. We like that last one best.</p>
+    </section>
+
+    <section class="contact-grid section">
+      <form class="contact-form" id="contactForm" novalidate>
+        <div class="field">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required autocomplete="name" />
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required autocomplete="email" />
+        </div>
+        <div class="field">
+          <label for="topic">Topic</label>
+          <select id="topic" name="topic">
+            <option>Booking enquiry</option>
+            <option>Film club letter</option>
+            <option>Request a film</option>
+            <option>Lost property (we have a fine collection)</option>
+            <option>Something else</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+        </div>
+        <button class="btn btn-red" type="submit">Send to the booth</button>
+        <p class="form-status" role="status" aria-live="polite"></p>
+      </form>
+
+      <aside class="contact-side">
+        <div class="side-card">
+          <p class="kicker">The cinema</p>
+          <p><strong>Kino enkelkino</strong><br />Torggata 14<br />0181 Oslo, Norway</p>
+        </div>
+        <div class="side-card">
+          <p class="kicker">Booth hours</p>
+          <p><strong>Mon–Sun</strong> 14:00 – 22:00<br /><strong>Phone</strong> from 10:00<br />Closed Christmas Day — even we have families</p>
+        </div>
+        <div class="side-card">
+          <p class="kicker">Write</p>
+          <p><a href="mailto:kontor@kinooslo.no">kontor@kinooslo.no</a><br /><a href="tel:+4722334410">+47 22 33 44 10</a></p>
+        </div>
+        <div class="side-card side-card-img">
+          <img src="/kino/img/vhs-box.jpg" alt="A VHS tape surrounded by popcorn" />
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script type="module" src="/src/pages/contact.js"></script>
+</body>
+</html>
