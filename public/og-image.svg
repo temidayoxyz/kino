@@ -6,6 +6,6 @@
   <text x="100" y="290" font-family="Georgia, serif" font-size="150" fill="#F2EBDD">Kino</text>
   <text x="102" y="355" font-family="Georgia, serif" font-size="42" font-style="italic" fill="#E5B98A" />
   <text x="102" y="430" font-family="Arial, sans-serif" font-size="25" fill="#C9A227" letter-spacing="6">OSLO'S LAST SINGLE-SCREEN CINEMA</text>
-  <text x="102" y="490" font-family="Arial, sans-serif" font-size="24" fill="#F2EBDD">One screen · 35mm · since 1937</text>
-  <text x="102" y="530" font-family="Arial, sans-serif" font-size="21" fill="#E5DCC9">Now showing: Casablanca · tonight 19:00</text>
+  <text x="102" y="490" font-family="Arial, sans-serif" font-size="24" fill="#F2EBDD">One screen, 35mm, since 1937</text>
+  <text x="102" y="530" font-family="Arial, sans-serif" font-size="21" fill="#E5DCC9">Now showing: Casablanca, tonight 19:00</text>
 </svg>

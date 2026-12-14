@@ -43,7 +43,7 @@ h1 em, h2 em { font-style: italic; font-family: var(--font-display); }
 
 ::selection { background: var(--oxblood); color: var(--cream); }
 
-:focus-visible { outline: 2px solid var(--oxblood); outline-offset: 3px; }
+:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
 
 /* ── Header ── */
 
@@ -131,7 +131,7 @@ h1 em, h2 em { font-style: italic; font-family: var(--font-display); }
   position: absolute;
   left: 0; bottom: -2px;
   width: 0; height: 2px;
-  background: var(--oxblood);
+  background: var(--gold);
   transition: width 0.3s;
 }
 
@@ -261,14 +261,6 @@ h1 em, h2 em { font-style: italic; font-family: var(--font-display); }
   width: 100%;
 }
 
-.kicker {
-  font-size: 0.75rem;
-  letter-spacing: 0.26em;
-  color: var(--gold);
-  margin-bottom: 1.1rem;
-  font-weight: 600;
-}
-
 .hero h1 {
   font-size: clamp(2.6rem, 7vw, 5.6rem);
   margin-bottom: 1.5rem;
@@ -302,7 +294,7 @@ h1 em, h2 em { font-style: italic; font-family: var(--font-display); }
   font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.26em;
-  color: var(--gold);
+  color: var(--cream);
 }
 
 .mq-title {
@@ -511,7 +503,7 @@ h1 em, h2 em { font-style: italic; font-family: var(--font-display); }
 .pday {
   font-family: var(--font-display);
   font-size: 1.3rem;
-  color: var(--oxblood);
+  color: var(--gold);
 }
 
 .pmain h2 { font-size: 1.4rem; margin-bottom: 0.3rem; }
@@ -605,7 +597,7 @@ h1 em, h2 em { font-style: italic; font-family: var(--font-display); }
 
 .rules-list strong {
   display: block;
-  color: var(--oxblood);
+  color: var(--gold);
   font-size: 0.76rem;
   letter-spacing: 0.16em;
   margin-bottom: 0.2rem;
@@ -644,7 +636,7 @@ h1 em, h2 em { font-style: italic; font-family: var(--font-display); }
 
 .hrow span {
   font-family: var(--font-display);
-  color: var(--oxblood);
+  color: var(--gold);
   font-size: 1rem;
 }
 
@@ -688,7 +680,7 @@ h1 em, h2 em { font-style: italic; font-family: var(--font-display); }
 .field label {
   font-size: 0.75rem;
   letter-spacing: 0.22em;
-  color: var(--oxblood);
+  color: var(--gold);
   font-weight: 600;
 }
 
@@ -792,7 +784,7 @@ h1 em, h2 em { font-style: italic; font-family: var(--font-display); }
   transition: color 0.25s;
 }
 
-.footer-col a:hover { color: var(--oxblood); }
+.footer-col a:hover { color: var(--gold); }
 
 .footer-bottom {
   border-top: 1px solid var(--line);
@@ -802,7 +794,7 @@ h1 em, h2 em { font-style: italic; font-family: var(--font-display); }
   gap: 1rem;
   flex-wrap: wrap;
   font-size: 0.78rem;
-  color: rgba(242, 235, 221, 0.42);
+  color: rgba(242, 235, 221, 0.6);
 }
 
 .footer-bottom .projector { color: var(--gold); }

@@ -99,7 +99,7 @@ export function renderFooter() {
           <div class="footer-col">
             <h4>Tonight</h4>
             <ul>
-              <li><span style="color:rgba(242,235,221,0.6)">Casablanca · 35mm · 19:00</span></li>
+              <li><span style="color:rgba(242,235,221,0.6)">Casablanca, 35mm, 19:00</span></li>
               <li><span style="color:rgba(242,235,221,0.6)">Doors open 30 minutes early</span></li>
             </ul>
           </div>
