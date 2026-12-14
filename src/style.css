@@ -39,7 +39,7 @@ a { color: inherit; }
 
 h1, h2, h3 { font-family: var(--font-display); font-weight: 500; line-height: 1.15; }
 
-h1 em, h2 em { font-style: italic; color: var(--oxblood); }
+h1 em, h2 em { font-style: italic; font-family: var(--font-display); }
 
 ::selection { background: var(--oxblood); color: var(--cream); }
 
@@ -100,11 +100,10 @@ h1 em, h2 em { font-style: italic; color: var(--oxblood); }
 
 .brand-name sup {
   font-family: var(--font-body);
-  font-size: 0.58rem;
+  font-size: 0.75rem;
   font-weight: 500;
   color: var(--gold);
   letter-spacing: 0.22em;
-  text-transform: uppercase;
   margin-left: 0.4rem;
 }
 
@@ -121,7 +120,6 @@ h1 em, h2 em { font-style: italic; color: var(--oxblood); }
   font-size: 0.82rem;
   font-weight: 500;
   letter-spacing: 0.16em;
-  text-transform: uppercase;
   color: rgba(242, 235, 221, 0.68);
   padding: 0.3rem 0;
   position: relative;
@@ -203,7 +201,6 @@ h1 em, h2 em { font-style: italic; color: var(--oxblood); }
   font-size: 0.8rem;
   font-weight: 600;
   letter-spacing: 0.16em;
-  text-transform: uppercase;
   padding: 0.95rem 2.2rem;
   border: 1px solid transparent;
   cursor: pointer;
@@ -253,7 +250,7 @@ h1 em, h2 em { font-style: italic; color: var(--oxblood); }
   content: '';
   position: absolute;
   inset: 0;
-  background: linear-gradient(to top, rgba(23, 20, 26, 0.94) 0%, rgba(23, 20, 26, 0.4) 55%, rgba(23, 20, 26, 0.55) 100%);
+  background: rgba(23,20,26,0.78);
 }
 
 .hero-content {
@@ -265,9 +262,8 @@ h1 em, h2 em { font-style: italic; color: var(--oxblood); }
 }
 
 .kicker {
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   letter-spacing: 0.26em;
-  text-transform: uppercase;
   color: var(--gold);
   margin-bottom: 1.1rem;
   font-weight: 600;
@@ -303,10 +299,9 @@ h1 em, h2 em { font-style: italic; color: var(--oxblood); }
 }
 
 .mq-label {
-  font-size: 0.62rem;
+  font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.26em;
-  text-transform: uppercase;
   color: var(--gold);
 }
 
@@ -361,7 +356,7 @@ h1 em, h2 em { font-style: italic; color: var(--oxblood); }
 
 .film-img { position: relative; aspect-ratio: 4 / 3; overflow: hidden; }
 
-.film-img img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.7s; }
+.film-img img { width: 100%; height: 100%; object-fit: cover; transition: transform 300ms; }
 
 .film-card:hover .film-img img { transform: scale(1.05); }
 
@@ -388,10 +383,9 @@ h1 em, h2 em { font-style: italic; color: var(--oxblood); }
 .fmeta {
   display: block;
   margin: 0 1.6rem;
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.14em;
-  text-transform: uppercase;
   color: var(--gold);
 }
 
@@ -485,8 +479,7 @@ h1 em, h2 em { font-style: italic; color: var(--oxblood); }
 
 .page-hero {
   padding: 11rem 2rem 5.5rem;
-  border-bottom: 1px solid var(--line);
-  background: linear-gradient(180deg, var(--midnight-soft), var(--midnight));
+  background: var(--midnight-soft);
 }
 
 .page-hero h1 {
@@ -496,8 +489,8 @@ h1 em, h2 em { font-style: italic; color: var(--oxblood); }
 
 .page-hero .lede { color: rgba(242, 235, 221, 0.78); max-width: 52ch; }
 
-.page-hero-club { background: linear-gradient(180deg, #2A1A1E, var(--midnight)); }
-.page-hero-contact { background: linear-gradient(180deg, #1E1D28, var(--midnight)); }
+.page-hero-club { background: rgba(42,26,30,0.78); }
+.page-hero-contact { background: rgba(30,29,40,0.78); }
 
 /* ── Program list ── */
 
@@ -526,10 +519,9 @@ h1 em, h2 em { font-style: italic; color: var(--oxblood); }
 .pmain p { font-size: 0.88rem; color: rgba(242, 235, 221, 0.7); max-width: 56ch; }
 
 .ptime {
-  font-size: 0.74rem;
+  font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.14em;
-  text-transform: uppercase;
   color: var(--gold);
   text-align: right;
 }
@@ -581,9 +573,8 @@ h1 em, h2 em { font-style: italic; color: var(--oxblood); }
   color: var(--gold);
   display: inline-block;
   min-width: 130px;
-  font-size: 0.74rem;
+  font-size: 0.75rem;
   letter-spacing: 0.14em;
-  text-transform: uppercase;
 }
 
 @media (max-width: 860px) { .booking { grid-template-columns: 1fr; } }
@@ -617,7 +608,6 @@ h1 em, h2 em { font-style: italic; color: var(--oxblood); }
   color: var(--oxblood);
   font-size: 0.76rem;
   letter-spacing: 0.16em;
-  text-transform: uppercase;
   margin-bottom: 0.2rem;
 }
 
@@ -696,9 +686,8 @@ h1 em, h2 em { font-style: italic; color: var(--oxblood); }
 .field { display: grid; gap: 0.4rem; }
 
 .field label {
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   letter-spacing: 0.22em;
-  text-transform: uppercase;
   color: var(--oxblood);
   font-weight: 600;
 }
@@ -718,7 +707,7 @@ h1 em, h2 em { font-style: italic; color: var(--oxblood); }
 .field input:focus,
 .field select:focus,
 .field textarea:focus {
-  outline: none;
+  outline: 2px solid var(--accent, currentColor); outline-offset: 2px;
   border-color: var(--gold);
 }
 
@@ -751,8 +740,8 @@ h1 em, h2 em { font-style: italic; color: var(--oxblood); }
 
 .reveal {
   opacity: 0;
-  transform: translateY(26px);
-  transition: opacity 0.7s ease, transform 0.7s ease;
+  transform: translateY(12px);
+  transition: opacity 300ms ease, transform 300ms ease;
 }
 
 .reveal.visible { opacity: 1; transform: none; }
@@ -787,9 +776,8 @@ h1 em, h2 em { font-style: italic; color: var(--oxblood); }
 .footer-cols { display: flex; gap: 4rem; flex-wrap: wrap; }
 
 .footer-col h4 {
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   letter-spacing: 0.24em;
-  text-transform: uppercase;
   color: var(--gold);
   margin-bottom: 1rem;
   font-weight: 600;
